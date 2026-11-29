@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Omkar Swami, Full Stack Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#101a3a"/>
+      <stop offset="1" stop-color="#1b1146"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.15" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.9" cy="0.95" r="0.6">
+      <stop offset="0" stop-color="#d946ef" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <clipPath id="round"><rect width="1000" height="280" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1000" height="280" fill="url(#bg)"/>
+    <rect width="1000" height="280" fill="url(#grid)"/>
+    <rect width="1000" height="280" fill="url(#glowA)"/>
+    <rect width="1000" height="280" fill="url(#glowB)"/>
+
+    <!-- drifting orbs -->
+    <circle cx="840" cy="70" r="90" fill="#6366f1" fill-opacity="0.10">
+      <animate attributeName="cy" values="70;100;70" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="930" cy="210" r="60" fill="#22d3ee" fill-opacity="0.10">
+      <animate attributeName="cy" values="210;180;210" dur="6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- code window on the right -->
+    <g transform="translate(610 48)">
+      <rect width="330" height="184" rx="14" fill="#0b1226" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.10"/>
+      <circle cx="20" cy="20" r="5.5" fill="#ff5f57"/>
+      <circle cx="40" cy="20" r="5.5" fill="#febc2e"/>
+      <circle cx="60" cy="20" r="5.5" fill="#28c840"/>
+      <text x="84" y="24" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#94a3b8">auth.service.ts</text>
+      <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12.5">
+        <text x="20" y="56"><tspan fill="#c084fc">await</tspan><tspan fill="#e2e8f0"> argon2.</tspan><tspan fill="#7dd3fc">verify</tspan><tspan fill="#e2e8f0">(hash, pw)</tspan></text>
+        <text x="20" y="80"><tspan fill="#c084fc">const</tspan><tspan fill="#e2e8f0"> token = </tspan><tspan fill="#7dd3fc">randomBytes</tspan><tspan fill="#e2e8f0">(32)</tspan></text>
+        <text x="20" y="104"><tspan fill="#c084fc">await</tspan><tspan fill="#e2e8f0"> sessions.</tspan><tspan fill="#7dd3fc">create</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#fbbf24">sha256</tspan><tspan fill="#e2e8f0">(token))</tspan></text>
+        <text x="20" y="128"><tspan fill="#64748b">// only the hash is stored</tspan></text>
+        <text x="20" y="152"><tspan fill="#c084fc">return</tspan><tspan fill="#e2e8f0"> setCookie(</tspan><tspan fill="#86efac">'sid'</tspan><tspan fill="#e2e8f0">, token, {</tspan></text>
+        <text x="20" y="172"><tspan fill="#e2e8f0" dx="14">httpOnly: </tspan><tspan fill="#fbbf24">true</tspan><tspan fill="#e2e8f0"> })</tspan></text>
+      </g>
+      <rect x="20" y="162" width="8" height="2" fill="none"/>
+    </g>
+
+    <!-- left: text -->
+    <g font-family="ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+      <text x="56" y="82" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15" fill="#7dd3fc" letter-spacing="3">
+        <tspan>HELLO, I'M</tspan>
+        <animate attributeName="opacity" values="0;1" dur="0.8s" fill="freeze"/>
+      </text>
+      <text x="52" y="148" font-size="68" font-weight="800" fill="url(#name)" letter-spacing="-1.5">Omkar Swami
+        <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
+      </text>
+      <text x="56" y="188" font-size="22" font-weight="600" fill="#e2e8f0">Full Stack Engineer
+        <animate attributeName="opacity" values="0;1" dur="1.6s" fill="freeze"/>
+      </text>
+      <text x="56" y="218" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14" fill="#94a3b8">secure backends · fast React UIs · tested APIs</text>
+      <g transform="translate(56 238)">
+        <rect width="132" height="24" rx="12" fill="#22c55e" fill-opacity="0.15" stroke="#22c55e" stroke-opacity="0.6"/>
+        <circle cx="16" cy="12" r="4" fill="#22c55e">
+          <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
+        </circle>
+        <text x="28" y="16.5" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12" font-weight="600" fill="#86efac">Open to work</text>
+        <rect x="144" width="170" height="24" rx="12" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.18"/>
+        <text x="159" y="16.5" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12" fill="#cbd5e1">Mumbai, India → World</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="279" rx="21.5" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+</svg>

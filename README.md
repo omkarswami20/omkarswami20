@@ -49,7 +49,7 @@ I am going deeper into system design, Docker and cloud, and I am open to backend
 
 <img src="assets/h-skills.svg" width="100%" alt="Tech stack"/>
 
-<img src="assets/skills.svg" width="100%" alt="Backend: Node.js, Fastify, Express, Spring Boot, REST, JWT, RBAC, Zod, OpenAPI. Frontend: React, React Native, TypeScript, Redux Toolkit, RTK Query, Vite, Tailwind. Data: PostgreSQL, MySQL, SQLite/Turso, MongoDB, Redis. Tooling: Claude Code, Antigravity, Git, GitHub Actions, Vercel, Render, Postman, Vitest, Docker and AWS (learning)"/>
+<img src="assets/skills-tools.svg" width="100%" alt="Backend: Node.js, Fastify, Express, Spring Boot, REST, JWT, RBAC, Zod, OpenAPI. Frontend: React, React Native, TypeScript, Redux Toolkit, RTK Query, Vite, Tailwind. Data: PostgreSQL, MySQL, SQLite/Turso, MongoDB, Redis. Tooling: Claude Code, Antigravity, Git, GitHub Actions, Vercel, Render, Postman, Vitest, Docker and AWS (learning)"/>
 
 <img src="assets/h-now.svg" width="100%" alt="Right now"/>
 

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" role="img">
+
+  <defs>
+    <linearGradient id="tHnow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7dd3fc"/><stop offset="0.5" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+    <linearGradient id="lHnow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#818cf8" stop-opacity="0.8"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g font-family="ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+    <rect x="4" y="18" width="5" height="28" rx="2.5" fill="url(#tHnow)"/>
+    <text x="22" y="42" font-size="26" font-weight="800" fill="url(#tHnow)">Right now</text>
+    <rect x="178" y="31" width="822" height="2" fill="url(#lHnow)"/>
+    <circle r="4" cy="32" fill="#e879f9"><animate attributeName="cx" values="178;940;178" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="5s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
